@@ -26,6 +26,7 @@
 
 | Проект | Описание | Стек |
 |--------|----------|------|
+| [**roy-assistant**](https://github.com/DoctorSB/roy-assistant) | Локальный RAG-ассистент по видеокурсу: Whisper → Obsidian → Ollama, ответы со ссылками на секунду видео и автопроверкой по источникам, сравнение 4 моделей | Python, Ollama, RAG, MLX Whisper |
 | [**invest-notebook**](https://github.com/DoctorSB/invest-notebook) | AI-ассистент инвестора по модели NotebookLM: сводка недели и идеи под риск-профиль · [демо](https://doctorsb.github.io/invest-notebook/) | HTML, JS, LLM |
 | [**getcourse-scraper**](https://github.com/DoctorSB/getcourse-scraper) | Скачивание купленных курсов с GetCourse с веб-интерфейсом, докачкой и выгрузкой на Яндекс Диск | Node.js, Playwright, Docker |
 | [**star-atlas**](https://github.com/DoctorSB/star-atlas) | Интерактивная карта звёздного неба по каталогу HYG · [открыть](https://doctorsb.github.io/star-atlas/) | JS, Canvas |
