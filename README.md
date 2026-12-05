@@ -27,14 +27,14 @@
 | Проект | Описание | Стек |
 |--------|----------|------|
 | [**invest-notebook**](https://github.com/DoctorSB/invest-notebook) | AI-ассистент инвестора по модели NotebookLM: сводка недели и идеи под риск-профиль · [демо](https://doctorsb.github.io/invest-notebook/) | HTML, JS, LLM |
-| [**getcourse_scrapper**](https://github.com/DoctorSB/getcourse_scrapper) | Скачивание купленных курсов с GetCourse с веб-интерфейсом, докачкой и выгрузкой на Яндекс Диск | Node.js, Playwright, Docker |
+| [**getcourse-scraper**](https://github.com/DoctorSB/getcourse-scraper) | Скачивание купленных курсов с GetCourse с веб-интерфейсом, докачкой и выгрузкой на Яндекс Диск | Node.js, Playwright, Docker |
 | [**star-atlas**](https://github.com/DoctorSB/star-atlas) | Интерактивная карта звёздного неба по каталогу HYG · [открыть](https://doctorsb.github.io/star-atlas/) | JS, Canvas |
 | [**yks_hack**](https://github.com/DoctorSB/yks_hack) | Финал «Лидеров цифровой трансформации Якутии»: ИИ-помощник на ruT5 | Vue, Fastify, Flask, Docker |
 | [**VolgaHack**](https://github.com/DoctorSB/VolgaHack) | Сайт кластеров Самары, анализ тональности отзывов и Telegram-бот | Vue, Python, NLP |
 | [**SmartHostel_Telegram_Bot**](https://github.com/DoctorSB/SmartHostel_Telegram_Bot) | Бронь стиральных машин и сушилок в общежитии с таймерами | Python, aiogram, Docker |
 | [**OilHack**](https://github.com/DoctorSB/OilHack) | Хакатон Газпрома: анализ и визуализация данных добычи, карты энтропии | Python, pandas, Jupyter |
 | [**DobroStart_Telegram_Bot**](https://github.com/DoctorSB/DobroStart_Telegram_Bot) | Бот фонда: регистрация и пожертвования через Telegram Payments (3 место /startDobro) | Python, aiogram, Web App |
-| [**ruby**](https://github.com/DoctorSB/ruby) | Маркетплейс: роли, категории, комментарии, уведомления в Telegram | Ruby on Rails |
+| [**rails-marketplace**](https://github.com/DoctorSB/rails-marketplace) | Маркетплейс: роли, категории, комментарии, уведомления в Telegram | Ruby on Rails |
 | [**School21_intro**](https://github.com/DoctorSB/School21_intro) | Месячный интенсив Школы 21: Pong, Game of Life, своя `string.h` | C, Bash |
 | [**Contests**](https://github.com/DoctorSB/Contests) | Решения контестов Яндекса, Ozon Route 256, Т-Банка, Касперского, hh.ru | Python |
 
@@ -45,7 +45,7 @@
 
 | Проект | Описание |
 |--------|----------|
-| [Multiproccesing_and_Threads_Python](https://github.com/DoctorSB/Multiproccesing_and_Threads_Python) | примеры `threading`, `multiprocessing`, `asyncio` |
+| [Multiprocessing_and_Threads_Python](https://github.com/DoctorSB/Multiprocessing_and_Threads_Python) | примеры `threading`, `multiprocessing`, `asyncio` |
 | [GPT_Telegram_Bot](https://github.com/DoctorSB/GPT_Telegram_Bot) | Telegram-бот на OpenAI API |
 | [Notice_Telegram_Bot_v2](https://github.com/DoctorSB/Notice_Telegram_Bot_v2) | бот для выдачи и проверки заданий в команде |
 | [IT-School_Samsung_Application](https://github.com/DoctorSB/IT-School_Samsung_Application) | мессенджер на Android + Firebase, финальный проект IT-школы Samsung |
